@@ -1,0 +1,55 @@
+Structure & Code:
+- Break code into modules (engine.py, aero.py, tires.py, etc.)
+- Use classes for car components
+- Add config file for inputs (JSON/YAML)
+- Add logging system
+- Create a CLI version
+
+Validation:
+- Compare sim outputs with real-world data
+- Add error margins and state assumptions
+- Print sanity checks
+- Add a “reality match” score or metric
+
+Optimization:
+- Let user set performance goals
+- Add basic optimization algorithm (brute-force or genetic)
+- Plot tradeoffs (e.g. speed vs safety)
+
+Crash and Safety:
+- Simulate basic crashes (e.g. frontal impact)
+- Model energy absorption and G-forces
+- Factor in frame stiffness and crumple zones
+- Create your own safety score
+
+Scientific Thinking:
+- Add uncertainty/error estimates
+- Average results across multiple runs
+- Add error bars to plots
+
+Output and Reports:
+- Export results to CSV, PDF, or JSON
+- Auto-generate graphs
+- Build a basic report generator
+
+Interfaces:
+- Keep GUI (Tkinter)
+- Add a command-line version
+- (Optional) Build a web version later
+
+AI or Smart Logic (optional):
+- Add a rules engine (e.g. "if traction is low, change tires")
+- Implement a simple genetic algorithm
+- (Future) Use ML to predict outcomes based on inputs
+
+Documentation and Communication:
+- Write blog posts explaining each part
+- Include diagrams of your sim setup
+- Clearly explain why your choices matter
+
+Extra Modules (future ideas):
+- Tire wear
+- Fuel use
+- Environmental effects (weather, temp, altitude)
+- Suspension model
+- Multi-car comparison
